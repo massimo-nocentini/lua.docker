@@ -4,7 +4,7 @@ FROM ubuntu:latest
 
 WORKDIR /home/ubuntu
 
-RUN apt-get update && apt-get upgrade -y && apt-get install -y wget clang make build-essential git sudo
+RUN apt-get update && apt-get upgrade -y && apt-get install -y wget clang make build-essential git sudo libreadline-dev
 
 RUN wget --no-verbose https://www.lua.org/ftp/lua-5.4.8.tar.gz && tar xf lua-5.4.8.tar.gz && cd lua-5.4.8 \
 	&& make CC="clang" MYCFLAGS="-fPIC" linux-readline \
