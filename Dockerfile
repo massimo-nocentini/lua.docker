@@ -10,3 +10,5 @@ RUN wget --no-verbose https://www.lua.org/ftp/lua-5.4.8.tar.gz && tar xf lua-5.4
 	&& make CC="clang" MYCFLAGS="-fPIC" linux-readline \
 	&& sudo make CC="clang" MYCFLAGS="-fPIC" linux-readline install \
 	&& cd .. && rm -rf lua-5.4.8*
+
+ENTRYPOINT [ "lua" ]
